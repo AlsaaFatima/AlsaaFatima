@@ -41,5 +41,5 @@ in data analysis, machine learning, and problem-solving.
 ---
 
 ### 🔗 Connect With Me
-- **LinkedIn:** linkedin.com/in/alsaa-fatima-962ab3304
+- **LinkedIn:** https://linkedin.com/in/alsaa-fatima-962ab3304
 - **GitHub:** https://github.com/AlsaaFatima
