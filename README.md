@@ -1,16 +1,45 @@
-## Hi there 👋
+## Hi, I'm Alsaa Fatima 👋
 
-<!--
-**AlsaaFatima/AlsaaFatima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student | Aspiring Data Analyst / Machine Learning Engineer  
+📍 Bangalore, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Skills
+- **Programming:** Python, Java, C, HTML
+- **Data Analysis:** pandas, NumPy, matplotlib
+- **Machine Learning:** scikit-learn
+- **Databases:** SQL
+- **Business Intelligence:** Power BI
+- **Tools:** GitHub, Linux (basic), Android Studio
+
+---
+
+### 📌 Featured Projects
+
+#### 🔍 Credit Card Fraud Detection System
+- Built a machine learning model to detect fraudulent credit card transactions
+- Handled imbalanced datasets and performed feature engineering
+- Evaluated performance using accuracy and ROC curve
+- **Tech:** Python, pandas, NumPy, scikit-learn  
+
+👉 Repository: https://github.com/AlsaaFatima/credit-card-fraud-detection
+
+---
+
+#### 🎥 Real-Time Object Detection System
+- Implemented object detection using YOLO and OpenCV
+- Achieved real-time detection for multiple object classes
+- **Tech:** Python, OpenCV, YOLO
+
+---
+
+### 🎯 Career Objective
+Aspiring data professional seeking entry-level opportunities to apply skills
+in data analysis, machine learning, and problem-solving.
+
+---
+
+### 🔗 Connect With Me
+- **LinkedIn:** linkedin.com/in/alsaa-fatima-962ab3304
+- **GitHub:** https://github.com/AlsaaFatima
